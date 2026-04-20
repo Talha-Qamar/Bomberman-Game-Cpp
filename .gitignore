@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Visual Studio user and cache files
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Build outputs
+*.obj
+*.obj.enc
+*.ilk
+*.pdb
+*.exe
+*.enc
+*.recipe
+
+# Project build directories
+SFML GAME/x64/
+**/x64/
+**/Debug/
+**/Release/
+
+# Archives
+*.zip
